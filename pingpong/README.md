@@ -2,7 +2,9 @@
 
 Jogo Pong clássico single-player com IA em 3 níveis, estilo neon/arcade, construído com **TypeScript + Vite + HTML5 Canvas**.
 
-> 🦎 Construído com o [Motor Kamelon](https://github.com/Sathanoj/Kamelon) — protocolo de engenharia guiado por IA (escopo → planejamento → execução com validação humana). O processo completo (BRD, TRD, PLAN) está em [`docs/`](docs/).
+> 🦎 Construído com o [Motor Kamelon](https://github.com/Sathanoj/Kamelon) — protocolo de engenharia guiado por IA (escopo → planejamento → execução com validação humana). O processo completo (BRD, TRD, PLAN, SESSION, CONTEXT_COMPACT) está em [`docs/`](docs/).
+>
+> ⚠️ **Motor não versionado** — instale localmente com `kamelon init` (veja [README do Kamelon](https://github.com/Sathanoj/Kamelon#instala%C3%A7%C3%A3o)).
 
 ## 🎮 Jogar Online
 - **GitHub Pages:** `https://<seu-usuario>.github.io/pingpong/` (após deploy)
@@ -29,7 +31,12 @@ Jogo Pong clássico single-player com IA em 3 níveis, estilo neon/arcade, const
 
 ### Instalação
 ```bash
+# 1. Instale as dependências do projeto
 npm install
+
+# 2. Instale o Motor Kamelon (para continuar o desenvolvimento com IA)
+kamelon init
+# ou: npx kamelon@0.0.1-alpha init
 ```
 
 ### Servidor de desenvolvimento (com HMR)
