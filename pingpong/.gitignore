@@ -1,0 +1,10 @@
+# Dependências e artefatos de build
+node_modules/
+dist/
+
+# Logs
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db

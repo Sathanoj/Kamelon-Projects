@@ -1,2 +1,2 @@
-# Projetos desta galeria têm repositório próprio — o índice versiona apenas este README
-/*/
+# Cada exemplo exclui seu próprio build/dependências (ver pingpong/.gitignore).
+# node_modules/ e dist/ são ignorados recursivamente pelo .gitignore de cada exemplo.
