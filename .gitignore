@@ -1,2 +1,6 @@
 # Cada exemplo exclui seu próprio build/dependências (ver pingpong/.gitignore).
 # node_modules/ e dist/ são ignorados recursivamente pelo .gitignore de cada exemplo.
+
+# Kamelon Page: projeto com repositório próprio (github.com/Sathanoj/kamelon-page).
+# Mantido localmente aqui só para desenvolvimento — não versionar neste monorepo.
+Kamelon Page/
