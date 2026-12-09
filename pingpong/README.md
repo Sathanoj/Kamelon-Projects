@@ -3,6 +3,8 @@
 > Pong single-player com IA em três níveis, feito para aprender game dev web — sem
 > framework, sem assets, sem build pesado. O jogo inteiro ocupa 20,8 kB de JavaScript.
 
+![Arena do PONG em jogo: raquetes neon, bola com trilha e placar 0–0](screenshot.webp)
+
 | | |
 |---|---|
 | **Status** | publicado |
