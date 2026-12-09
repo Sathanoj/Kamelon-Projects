@@ -1,0 +1,16 @@
+{
+  "id": "pingpong",
+  "name": "PONG Neon Arcade",
+  "tagline": "Pong single-player com IA em 3 níveis e visual neon — zero assets externos",
+  "status": "published",
+  "builtWith": "Motor Kamelon",
+  "stack": ["TypeScript", "Vite 5", "HTML5 Canvas", "Web Audio API"],
+  "repo": "https://github.com/Sathanoj/pingpong",
+  "site": "https://sathanoj.github.io/pingpong/",
+  "screenshot": "screenshot.webp",
+  "highlights": [
+    "Zero assets: raquetes, glow, partículas e sons gerados em código",
+    "Colisão preditiva (swept) — a bola não atravessa a raquete em alta velocidade",
+    "IA determinística por nível: erro, atraso de reação e velocidade escalados — sem machine learning"
+  ]
+}
