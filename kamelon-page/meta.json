@@ -6,7 +6,7 @@
   "builtWith": "Motor Kamelon",
   "stack": ["React 18", "TypeScript", "Vite 6", "CSS"],
   "repo": "https://github.com/Sathanoj/kamelon-page",
-  "site": null,
+  "site": "https://sathanoj.github.io/kamelon-page/",
   "screenshot": "screenshot.webp",
   "highlights": [
     "Tema camaleão: matiz global dirigida por scroll, hover e inatividade",

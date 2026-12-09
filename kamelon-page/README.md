@@ -8,7 +8,7 @@ Landing page oficial do **motor Kamelon** — a porta de entrada do produto. Con
 |---|---|
 | **Status** | Publicado — v0.1 |
 | **Código** | [github.com/Sathanoj/kamelon-page](https://github.com/Sathanoj/kamelon-page) |
-| **Site** | aguardando deploy (GitHub Pages) |
+| **Site** | [sathanoj.github.io/kamelon-page](https://sathanoj.github.io/kamelon-page/) |
 | **Stack** | React 18 · TypeScript · Vite 6 · CSS puro |
 
 ## O problema

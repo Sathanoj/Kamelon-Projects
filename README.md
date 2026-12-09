@@ -8,13 +8,13 @@ Cada exemplo inclui o **processo completo**: a pasta `docs/` (BRD, TRD, PLAN, SE
 
 [![Kamelon Page — landing page do motor](kamelon-page/screenshot.webp)](kamelon-page/)
 
-**Kamelon Page** — a landing page do motor, construída com o próprio motor. Bilíngue (PT/EN), tema que muda de cor com o scroll e zero backend. → [case study](kamelon-page/) · [código](https://github.com/Sathanoj/kamelon-page)
+**Kamelon Page** — a landing page do motor, construída com o próprio motor. Bilíngue (PT/EN), tema que muda de cor com o scroll e zero backend. → [site](https://sathanoj.github.io/kamelon-page/) · [case study](kamelon-page/) · [código](https://github.com/Sathanoj/kamelon-page)
 
 ## Exemplos
 
 | Exemplo | O que é | Stack | Como rodar |
 |---------|---------|-------|------------|
-| [kamelon-page](kamelon-page/) | Landing page oficial do motor — bilíngue, tema camaleão | React, TypeScript, Vite | `git clone https://github.com/Sathanoj/kamelon-page` |
+| [kamelon-page](kamelon-page/) | Landing page oficial do motor — bilíngue, tema camaleão | React, TypeScript, Vite | [site](https://sathanoj.github.io/kamelon-page/) · [código](https://github.com/Sathanoj/kamelon-page) |
 | [pingpong](pingpong/) | Pong neon arcade single-player, IA em 3 níveis | TypeScript, Vite, HTML5 Canvas | `cd pingpong && npm install && npm run dev` |
 
 ## Como rodar um exemplo
