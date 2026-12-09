@@ -2,6 +2,7 @@
   "id": "kamelon-page",
   "name": "Kamelon Page",
   "tagline": "Landing page oficial do motor Kamelon",
+  "taglineEn": "The official landing page of the Kamelon engine",
   "status": "published",
   "builtWith": "Motor Kamelon",
   "stack": ["React 18", "TypeScript", "Vite 6", "CSS"],

@@ -2,6 +2,7 @@
   "id": "pingpong",
   "name": "PONG Neon Arcade",
   "tagline": "Pong single-player com IA em 3 níveis e visual neon — zero assets externos",
+  "taglineEn": "Single-player Pong with 3-level AI and neon visuals — zero external assets",
   "status": "published",
   "builtWith": "Motor Kamelon",
   "stack": ["TypeScript", "Vite 5", "HTML5 Canvas", "Web Audio API"],
