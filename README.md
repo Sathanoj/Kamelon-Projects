@@ -45,6 +45,10 @@ Cada exemplo é uma subpasta navegável. Para baixar apenas um deles em `.zip`:
 2. Abra o OpenCode / Claude Code / Copilot na pasta e diga: **"Inicie o Kamelon"**
 3. Ao finalizar, adicione à tabela acima e abra um pull request.
 
+## Ferramentas
+
+[`tools/kprojects.mjs`](tools/kprojects.mjs) — CLI local (zero dependências) que lista os projetos, mostra o que está pendente de push e quando a vitrine ficou atrás do projeto, e valida cada `meta.json`. Instalação, contrato do `meta.json` e fluxo de migração em [tools/README.md](tools/README.md).
+
 ## Licença
 
 [MIT](LICENSE) © 2026 Jonathas Menezes
