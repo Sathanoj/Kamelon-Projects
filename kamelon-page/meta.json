@@ -1,0 +1,16 @@
+{
+  "id": "kamelon-page",
+  "name": "Kamelon Page",
+  "tagline": "Landing page oficial do motor Kamelon",
+  "status": "published",
+  "builtWith": "Motor Kamelon",
+  "stack": ["React 18", "TypeScript", "Vite 6", "CSS"],
+  "repo": "https://github.com/Sathanoj/kamelon-page",
+  "site": null,
+  "screenshot": "screenshot.webp",
+  "highlights": [
+    "Tema camaleão: matiz global dirigida por scroll, hover e inatividade",
+    "i18n próprio PT/EN com detecção do navegador e preferência persistida",
+    "Build 100% estático, sem backend"
+  ]
+}
