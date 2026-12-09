@@ -23,7 +23,7 @@ Uma página única que funciona como funil: **hero** (o que é) → **como funci
 
 - **Tema camaleão sem biblioteca.** A matiz global da página é uma CSS custom property dirigida por um único hook (`useChameleon`): acompanha o scroll, reage ao hover e gira sozinha após inatividade. Nada de framer-motion — o efeito é interpolado no próprio CSS.
 - **i18n caseiro.** Um provider com dois dicionários (`pt.json`, `en.json`), detecção do idioma do navegador e persistência da escolha. Conteúdo nunca duplicado em páginas separadas.
-- **Conteúdo separado da apresentação.** O grid de projetos lê de `src/data/projects.ts` e usa chaves de tradução — a intenção é que ele vire o índice da comunidade sem reescrever componente.
+- **Conteúdo separado da apresentação.** O grid de projetos não tem texto hardcoded: ele lê `projects.generated.json`, um snapshot gerado a partir dos `meta.json` da galeria [Kamelon-Projects](https://github.com/Sathanoj/Kamelon-Projects) — nome, tagline PT/EN, repositório, site e screenshot. Adicionar um projeto é editar a vitrine e rodar `npm run projects:sync`.
 - **Zero backend.** Build estático com caminhos relativos (`base: './'`), publicável em qualquer host estático.
 
 ## Como rodar
