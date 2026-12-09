@@ -44,3 +44,7 @@ Cada exemplo é uma subpasta navegável. Para baixar apenas um deles em `.zip`:
    - Windows (PowerShell): `irm https://raw.githubusercontent.com/Sathanoj/Kamelon/main/install.ps1 | iex`
 2. Abra o OpenCode / Claude Code / Copilot na pasta e diga: **"Inicie o Kamelon"**
 3. Ao finalizar, adicione à tabela acima e abra um pull request.
+
+## Licença
+
+[MIT](LICENSE) © 2026 Jonathas Menezes
