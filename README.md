@@ -2,12 +2,19 @@
 
 Coleção **selecionada** de projetos construídos com o [Motor Kamelon](https://github.com/Sathanoj/Kamelon) — o protocolo de engenharia que guia agentes de IA do escopo ao código.
 
-Cada exemplo inclui o **processo completo**: a pasta `docs/` (BRD, TRD, PLAN, SESSION) e o motor embutido — você vê *como* a IA construiu, além do resultado.
+Cada exemplo inclui o **processo completo**: a pasta `docs/` (BRD, TRD, PLAN, SESSION) — você vê *como* a IA construiu, além do resultado.
+
+## Destaque
+
+[![Kamelon Page — landing page do motor](kamelon-page/screenshot.webp)](kamelon-page/)
+
+**Kamelon Page** — a landing page do motor, construída com o próprio motor. Bilíngue (PT/EN), tema que muda de cor com o scroll e zero backend. → [case study](kamelon-page/) · [código](https://github.com/Sathanoj/kamelon-page)
 
 ## Exemplos
 
 | Exemplo | O que é | Stack | Como rodar |
 |---------|---------|-------|------------|
+| [kamelon-page](kamelon-page/) | Landing page oficial do motor — bilíngue, tema camaleão | React, TypeScript, Vite | `git clone https://github.com/Sathanoj/kamelon-page` |
 | [pingpong](pingpong/) | Pong neon arcade single-player, IA em 3 níveis | TypeScript, Vite, HTML5 Canvas | `cd pingpong && npm install && npm run dev` |
 
 ## Como rodar um exemplo
@@ -28,7 +35,7 @@ Cada exemplo é uma subpasta navegável. Para baixar apenas um deles em `.zip`:
 ## O que a coleção seleciona
 
 - **Subir para aqui = escolha deliberada** — só projetos que mostram o poder do motor (não é o workspace de tudo).
-- Um exemplo ganha **repositório próprio separado** quando passa a ter vida própria (deploy em produção, usuários, evolução séria) — e é linkado aqui.
+- Um exemplo ganha **repositório próprio separado** quando passa a ter vida própria (deploy em produção, usuários, evolução séria). Nesse caso ele entra aqui como **entrada de vitrine** — `README.md` (case study), `screenshot.webp` e `meta.json` — em vez de cópia do código, que mora no repositório dele.
 
 ## Criar um novo exemplo
 
