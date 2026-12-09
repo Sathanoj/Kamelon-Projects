@@ -632,6 +632,12 @@ function cmdCheck() {
     }
     if (!meta.screenshot) warns.push(`${where}: sem "screenshot"`);
     if (!meta.tagline) warns.push(`${where}: sem "tagline"`);
+    if (!meta.taglineEn) {
+      warns.push(`${where}: sem "taglineEn" (a grade da landing cai para o português)`);
+    }
+    if (meta.taglineEn !== undefined && typeof meta.taglineEn !== 'string') {
+      errors.push(`${where}: "taglineEn" deve ser texto`);
+    }
     if (!meta.site && !meta.releases?.url) {
       warns.push(`${where}: sem "site" nem "releases" (onde experimentar?)`);
     }
@@ -716,6 +722,7 @@ function cmdNew(positional, opts) {
     id,
     name,
     tagline: '',
+    taglineEn: '',
     status: 'wip',
     repo,
     site,

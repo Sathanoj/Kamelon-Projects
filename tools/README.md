@@ -94,6 +94,7 @@ da pasta.
 | `id` | string | identificador/slug (igual à pasta) |
 | `name` | string | nome exibido |
 | `tagline` | string | uma linha de descrição |
+| `taglineEn` | string | a mesma linha em inglês (a grade da landing é bilíngue) |
 | `status` | `published` \| `wip` \| `archived` | maturidade |
 | `repo` | URL | repositório do código |
 | `site` | URL | versão jogável/navegável (web) |
@@ -109,6 +110,7 @@ Exemplo com releases (jogo de desktop):
   "id": "meu-jogo",
   "name": "Meu Jogo",
   "tagline": "Arcade em pixel art feito com o motor",
+  "taglineEn": "Pixel-art arcade built with the engine",
   "status": "published",
   "repo": "https://github.com/Sathanoj/meu-jogo",
   "releases": {
