@@ -4,3 +4,6 @@
 # Kamelon Page: projeto com repositório próprio (github.com/Sathanoj/kamelon-page).
 # Mantido localmente aqui só para desenvolvimento — não versionar neste monorepo.
 Kamelon Page/
+
+# Overrides locais da CLI (caminho de cada projeto nesta máquina).
+projects.local.json
