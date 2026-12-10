@@ -48,7 +48,7 @@ Aqui nesta galeria ficam só as vitrines: `README.md` (case study),
    ```
 4. Adicione a linha na tabela acima e abra um pull request.
 
-O motor não é versionado: ele fica em `Kamelon/`, que o `.gitignore` de cada projeto exclui — só código, `docs/` e configuração de build vão para o repositório. Para atualizar o motor: `npx kamelon upgrade --motor Kamelon`.
+O motor não é versionado: ele fica em `Kamelon/`, que o `.gitignore` de cada projeto exclui — só código, `docs/` e configuração de build vão para o repositório. Para atualizar o motor: `npx kamelon upgrade`.
 
 ## Ferramentas
 
