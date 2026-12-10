@@ -32,10 +32,14 @@ Aqui nesta galeria ficam só as vitrines: `README.md` (case study),
 
 ## Criar um novo projeto
 
-1. Crie o projeto em uma pasta própria e instale o motor nela (instruções no [README do Kamelon](https://github.com/Sathanoj/Kamelon#instalação)):
-   - Linux/macOS: `bash <(curl -fsSL https://raw.githubusercontent.com/Sathanoj/Kamelon/main/install.sh)`
-   - Windows (PowerShell): `irm https://raw.githubusercontent.com/Sathanoj/Kamelon/main/install.ps1 | iex`
-2. Abra o OpenCode / Claude Code / Copilot na pasta e diga: **"Inicie o Kamelon"**
+1. Crie a pasta do projeto e instale o motor nela — o comando único exige Node 18+, e as outras formas de instalação estão no [README do Kamelon](https://github.com/Sathanoj/Kamelon#instalação):
+
+   ```bash
+   mkdir meu-projeto && cd meu-projeto
+   npx kamelon init          # cria Kamelon/ (motor) + docs/ (produto)
+   ```
+
+2. Abra o OpenCode / Claude Code / Copilot na **pasta do projeto** e diga: **"Inicie o Kamelon"**
 3. Quando o projeto tiver vida própria (build, deploy), crie o repositório dele e registre a vitrine aqui:
    ```bash
    kprojects new meu-projeto --dir ../meu-projeto
@@ -43,6 +47,8 @@ Aqui nesta galeria ficam só as vitrines: `README.md` (case study),
    kprojects check
    ```
 4. Adicione a linha na tabela acima e abra um pull request.
+
+O motor não é versionado: ele fica em `Kamelon/`, que o `.gitignore` de cada projeto exclui — só código, `docs/` e configuração de build vão para o repositório. Para atualizar o motor: `npx kamelon upgrade --motor Kamelon`.
 
 ## Ferramentas
 
