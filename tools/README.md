@@ -25,8 +25,15 @@ projeto.
 ln -sf "$PWD/tools/kprojects.mjs" ~/.local/bin/kprojects
 ```
 
-`~/.local/bin` já está no `PATH`. Se preferir, use um alias:
-`alias kp='node ~/Documentos/MyProjects/kamelon-projects/tools/kprojects.mjs'`.
+`~/.local/bin` já está no `PATH`. Se preferir um alias, rode da raiz do repo:
+
+```bash
+alias kp="$PWD/tools/kprojects.mjs"
+```
+
+A CLI descobre os clones pelo `remote` do git a partir do **pai da galeria**. Por
+isso a convenção: galeria e projetos irmãos dentro de uma árvore só deles —
+nada de espalhar repositório no meio da pasta de projetos pessoais.
 
 ## Uso
 
@@ -64,12 +71,13 @@ Projeto em outro disco? Crie `projects.local.json` (gitignored):
 
 ```json
 {
-  "meu-projeto": "/mnt/outro/lugar/meu-projeto"
+  "meu-projeto": "/caminho/do/projeto"
 }
 ```
 
-Convenção recomendada: clones **irmãos** da galeria, não dentro dela — assim a
-galeria não acumula `.gitignore` e ruído no `git status`.
+Convenção recomendada: clones **irmãos da galeria**, todos dentro de uma árvore
+dedicada — assim a CLI não varre a pasta de projetos pessoais e a galeria não
+acumula `.gitignore` e ruído no `git status`.
 
 ## Segurança do push
 
