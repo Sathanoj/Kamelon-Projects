@@ -34,7 +34,7 @@ ln -sf "$PWD/tools/kprojects.mjs" ~/.local/bin/kprojects
 kprojects                       estado de todos os projetos
 kprojects status --net          idem, checando o site/releases por HTTP
 kprojects sync                  git fetch em tudo e depois o status
-kprojects push [id…]            envia o que está pronto (ver segurança)
+kprojects push [id…]            envia os commits pendentes de cada repositório
 kprojects push -y --dry-run     mostra o plano sem tocar em nada
 kprojects clone [id…]           clona os projetos que faltam no disco
 kprojects check                 valida meta.json e arquivos da vitrine
@@ -75,8 +75,9 @@ galeria não acumula `.gitignore` e ruído no `git status`.
 
 `kprojects push` nunca é um "push cego":
 
-- só envia repositório com **árvore limpa** (arquivo não commitado = trabalho em
-  andamento = fora) — use `--include-dirty` se realmente quiser;
+- envia **só commits** — arquivo não commitado continua no disco e não bloqueia o
+  push (a CLI avisa quantos ficaram de fora); use `--require-clean` para exigir
+  árvore limpa;
 - **não** envia se estiver atrás do remoto (nada de force, nada de rewrite);
 - mostra o plano e pede confirmação (`-y` pula);
 - envia a **galeria por último**, depois dos projetos.
@@ -145,5 +146,5 @@ Manutenção semanal:
 ```bash
 kprojects sync      # busca o que mudou no mundo
 kprojects status    # quem está pendente, quem está atrás, vitrine desatualizada
-kprojects push      # envia o que estiver limpo, com plano e confirmação
+kprojects push      # envia os commits pendentes, com plano e confirmação
 ```

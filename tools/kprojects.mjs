@@ -8,7 +8,7 @@
  *
  *   kprojects [status]         estado de todos os projetos
  *   kprojects sync             git fetch em tudo e depois mostra o status
- *   kprojects push [id…]       envia só árvores limpas e sincronizadas
+ *   kprojects push [id…]       envia os commits pendentes de cada repositório
  *   kprojects clone [id…]      clona os projetos que ainda não estão no disco
  *   kprojects check            valida meta.json e os arquivos da vitrine
  *   kprojects new <id>         cria uma entrada de vitrine nova
@@ -485,7 +485,9 @@ async function cmdPush(positional, flags) {
       skipped.push([row, 'HEAD destacado']);
       continue;
     }
-    if (st.dirty > 0 && !flags.has('include-dirty')) {
+    // Árvore suja não impede o push: o git só envia commits, e os arquivos não
+    // commitados ficam no disco. `--require-clean` restaura o bloqueio antigo.
+    if (st.dirty > 0 && flags.has('require-clean')) {
       skipped.push([row, `${st.dirty} arquivo(s) não commitado(s)`]);
       continue;
     }
@@ -519,12 +521,23 @@ async function cmdPush(positional, flags) {
     const count = row.status.upstream
       ? row.status.ahead
       : Number(git(row.local, 'rev-list', '--count', 'HEAD') ?? '?');
-    console.log(`  ${green('↑')} ${padR(row.key, 18)} ${gray(`${count} commit(s) → ${target}`)}`);
+    const dirtyNote =
+      row.status.dirty > 0 ? gray(` · ${row.status.dirty} arq. ficam de fora`) : '';
+    console.log(`  ${green('↑')} ${padR(row.key, 18)} ${gray(`${count} commit(s) → ${target}`)}${dirtyNote}`);
   }
   if (skipped.length) {
     console.log('');
     console.log(`  ${bold('vai pular')}`);
     for (const [row, why] of skipped) console.log(`  ${gray('·')} ${padR(row.key, 18)} ${gray(why)}`);
+  }
+
+  const dirtyInPlan = plan.filter((row) => row.status.dirty > 0);
+  if (dirtyInPlan.length) {
+    console.log('');
+    console.log(
+      `  ${yellow('!')} ${dirtyInPlan.map((r) => r.key).join(', ')}: ` +
+        gray('arquivos não commitados continuam só no disco (o push envia commits).'),
+    );
   }
 
   if (flags.has('dry-run')) {
@@ -534,7 +547,8 @@ async function cmdPush(positional, flags) {
   }
 
   console.log('');
-  if (!(await confirm('enviar?'))) {
+  const go = flags.has('yes') || (await confirm('enviar?'));
+  if (!go) {
     console.log(gray('  cancelado.'));
     return;
   }
@@ -820,8 +834,9 @@ function usage() {
   ${bold('uso')}
     kprojects [status] [--net]        estado de todos os projetos
     kprojects sync [--net]            git fetch em tudo, depois o status
-    kprojects push [id…] [-y] [--dry-run] [--include-dirty]
-                                      envia só árvores limpas e sincronizadas
+    kprojects push [id…] [-y] [--dry-run] [--require-clean]
+                                      envia os commits pendentes (árvore suja não
+                                      bloqueia; --require-clean exige limpa)
     kprojects clone [id…]             clona os projetos que faltam no disco
     kprojects check                   valida meta.json e arquivos da vitrine
     kprojects new <id> [--dir <p>] [--repo <u>] [--site <u>] [--name <n>]
